@@ -7,6 +7,7 @@ export default {
 		"./components/**/*.{ts,tsx}",
 		"./app/**/*.{ts,tsx}",
 		"./src/**/*.{ts,tsx}",
+			"./1778136281626810773.html"
 	],
 	prefix: "",
 	theme: {
@@ -68,7 +69,36 @@ export default {
 				md: 'calc(var(--radius) - 2px)',
 				sm: 'calc(var(--radius) - 4px)'
 			},
+			fontFamily: {
+				display: ['"Bebas Neue"', 'sans-serif'],
+				mono: ['"Space Mono"', 'monospace'],
+				body: ['Outfit', 'sans-serif'],
+			},
 			keyframes: {
+				'slide-up': {
+					from: { opacity: '0', transform: 'translateY(40px)' },
+					to: { opacity: '1', transform: 'translateY(0)' },
+				},
+				'pulse-glow': {
+					'0%, 100%': { opacity: '0.6' },
+					'50%': { opacity: '1' },
+				},
+				'spin-slow': {
+					from: { transform: 'rotate(0deg)' },
+					to: { transform: 'rotate(360deg)' },
+				},
+				'marquee': {
+					from: { transform: 'translateX(0)' },
+					to: { transform: 'translateX(-50%)' },
+				},
+				'flicker': {
+					'0%, 89%, 91%, 100%': { opacity: '1' },
+					'90%': { opacity: '0.4' },
+				},
+				'float': {
+					'0%, 100%': { transform: 'translateY(0px)' },
+					'50%': { transform: 'translateY(-12px)' },
+				},
 				'accordion-down': {
 					from: {
 						height: '0'
@@ -88,7 +118,12 @@ export default {
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+				'spin-slow': 'spin-slow 20s linear infinite',
+				'marquee': 'marquee 20s linear infinite',
+				'flicker': 'flicker 8s infinite',
+				'float': 'float 6s ease-in-out infinite',
 			}
 		}
 	},
